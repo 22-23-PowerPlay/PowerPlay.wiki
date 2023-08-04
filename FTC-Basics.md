@@ -10,6 +10,7 @@ When you open the repository, you will see 3 main folders:
 The folder we write our code is the **Teamcode** folder. The other folders are used on a rare basis (FTCrobot controller has some example code and Gradle is used when importing external libraries).
 
 Code examples inside FTCRobotController
+
 <img width="365" alt="image" src="https://github.com/juniperrobotics/PowerPlay/assets/71951482/49905089-0aa1-4d4e-8578-e076b7bcd4ea">
 
 ### Teamcode: 
