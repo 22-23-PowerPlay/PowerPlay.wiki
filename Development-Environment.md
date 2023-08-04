@@ -8,4 +8,5 @@ To get the development environment running, follow these steps:
 4. Once Android studio is open, you want to connect the repository to the IDE. To do this, click "Get from VCS" at the top right, and enter the URL of the repository. 
 5. If it asks, click trust project, and the repository code should open up in your development environment. 
 
+Your screen should look something like this, with a readme page open. If this is the case, you're development environment is set up and you are ready to start programming! 
 <img width="1440" alt="image" src="https://github.com/juniperrobotics/PowerPlay/assets/71951482/4c751ddf-a49d-4f4f-be02-b95bce456696">
