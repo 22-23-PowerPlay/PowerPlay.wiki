@@ -2,7 +2,7 @@ Welcome to the PowerPlay wiki!
 
 Why do we use a GitHub repository? Maybe you don't know this, but GitHub is useful because it stores all the code you write on your local computer on the cloud. This makes it safely stored, and easier to share when working on a team. GitHub is made to handle projects that use Git, which is a version control System. Git is what allows you to save versions, merge changes, and collaborate. GitHub helps you see this with an interface. 
 
-# Read through the wiki pages to get an idea of how to use the Juniper GitHub repository and some conventions followed by the team. Main topics that are covered:
+### Read through the wiki pages to get an idea of how to use the Juniper GitHub repository and some conventions followed by the team. Main topics that are covered:
 
 1. General development environment setup 
 2. Understanding the FTC SDK + Coding conventions
